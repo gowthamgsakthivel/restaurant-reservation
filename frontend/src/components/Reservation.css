@@ -1,0 +1,19 @@
+.table-select {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  background-color: white;
+  cursor: pointer;
+}
+
+.table-select:focus {
+  outline: none;
+  border-color: #ff4444;
+}
+
+.table-select option {
+  padding: 0.5rem;
+} 
